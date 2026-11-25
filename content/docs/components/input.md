@@ -59,7 +59,7 @@ Use the `left_icon` or `right_icon` named slots to place an icon on either edge 
     <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-[1.75ch] text-gray-500"><svg class="size-4.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17 5l-10 14"></path></svg></div>
 </div>
 <div class="relative flex w-full items-center">
-    <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-[1.75ch] text-gray-500"><svg class="size-5" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"></path><path d="M3 7l9 6l9 -6"></path></svg></div>
+    <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-[1.75ch] text-gray-500"><svg class="size-4.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"></path><path d="M3 7l9 6l9 -6"></path></svg></div>
     <input type="email" class="c-input pl-[5.5ch]" placeholder="name@example.com" data-size="md">
 </div>
 {{< /component-preview >}}
