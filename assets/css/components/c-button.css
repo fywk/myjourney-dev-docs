@@ -62,6 +62,9 @@
   &[data-variant="dark"] {
     @apply border border-gray-800 bg-gray-950 text-white hover:bg-gray-800 focus-visible:outline-gray-800;
   }
+  &[data-variant="bold"] {
+    @apply bg-shade-0 text-shade-900 hover:bg-shade-100 focus-visible:outline-shade-800;
+  }
   &[data-variant="subtle"] {
     @apply bg-shade-200 text-shade-700 hover:bg-shade-300 focus-visible:outline-shade-600;
   }
