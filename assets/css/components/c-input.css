@@ -1,6 +1,6 @@
 .c-input {
   /* Base style */
-  @apply block w-full rounded-[1.25ch] border border-shade-300 bg-shade-0 text-shade-700 outline-accent-600 transition-colors placeholder:text-shade-500 disabled:cursor-not-allowed disabled:opacity-50;
+  @apply block w-full rounded-[1.25ch] border border-shade-300 bg-shade-0 text-shade-900 outline-accent-600 transition-colors placeholder:text-shade-500 disabled:cursor-not-allowed disabled:opacity-50;
 
   /* Sizes */
   &[data-size="xs"] {
